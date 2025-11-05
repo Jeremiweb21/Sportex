@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportéx - Your Sport Style Destination</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#home" class="logo">Sportéx</a>
+            <nav class="nav-desktop">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Product</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reviews">Review</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="animate-hero">Define Your Game.</h1>
+                <p class="animate-hero">Temukan koleksi sepatu dan pakaian olahraga terbaru.</p>
+                <a href="#products" class="cta-button animate-hero">Belanja Sekarang</a>
+            </div>
+            <div class="hero-image">
+                <img src="img/sepatu-removebg-preview.png" alt="Sepatu Olahraga Sportéx">
+            </div>
+        </section>
+
+        <section id="products" class="container section-padding">
+            <h2 class="section-title">Produk Unggulan</h2>
+            <div class="product-grid">
+                
+                <div class="product-card reveal">
+                    <img src="img/sepatu_2-removebg-preview (1).png" alt="Sepatu Gaya">
+                    <div class="product-info">
+                        <h3>Sepatu Gaya "Zenith"</h3>
+                        <p class="product-category">Sepatu Gaya</p>
+                        <p class="product-price">Rp 899.000</p>
+                        <button class="btn-product">Lihat Detail</button>
+                    </div>
+                </div>
+                
+                <div class="product-card reveal">
+                    <img src="img/sepatu 3.png" alt="Sepatu Olahraga">
+                    <div class="product-info">
+                        <h3>Sepatu "Velocity" Pro</h3>
+                        <p class="product-category">Sepatu Olahraga</p>
+                        <p class="product-price">Rp 1.250.000</p>
+                        <button class="btn-product">Lihat Detail</button>
+                    </div>
+                </div>
+                
+                <div class="product-card reveal">
+                    <img src="img/bajuolahraga.png" alt="Pakaian Olahraga">
+                    <div class="product-info">
+                        <h3>Tech-Fit Jersey</h3>
+                        <p class="product-category">Pakaian Olahraga</p>
+                        <p class="product-price">Rp 450.000</p>
+                        <button class="btn-product">Lihat Detail</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="container section-padding reveal">
+            <h2 class="section-title">Tentang Sportéx</h2>
+            <div class="about-content">
+                <p><strong>Sportéx</strong> lahir dari gairah akan olahraga dan gaya. Kami percaya bahwa apa yang Anda kenakan memengaruhi performa dan kepercayaan diri Anda, baik di lapangan maupun di jalan. Kami mendedikasikan diri untuk menyediakan sepatu dan pakaian dengan kualitas terbaik, desain inovatif, dan kenyamanan maksimal.</p>
+            </div>
+        </section>
+
+        <section id="reviews" class="section-padding reveal">
+            <div class="container">
+                <h2 class="section-title">Apa Kata Mereka?</h2>
+                <div class="review-grid">
+                    <div class="review-card">
+                        <p>"Kualitas sepatunya juara! Nyaman banget buat lari dan desainnya keren."</p>
+                        <div class="reviewer">
+                            <strong>- Andi R.</strong>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <p>"Pengiriman cepat, admin ramah. Jerseynya adem dan pas di badan. Recommended!"</p>
+                        <div class="reviewer">
+                            <strong>- Citra L.</strong>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="container section-padding reveal">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Nama Anda" required>
+                <input type="email" name="email" placeholder="Email Anda" required>
+                <textarea name="message" rows="5" placeholder="Pesan Anda" required></textarea>
+                <button type="submit" class="cta-button">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="social-media">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p>&copy; 2025 Sportéx. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <nav class="nav-mobile">
+        <a href="#home" class="nav-link active" aria-label="Home">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#products" class="nav-link" aria-label="Produk">
+            <i class="fas fa-store"></i>
+            <span>Produk</span>
+        </a>
+        <a href="#reviews" class="nav-link" aria-label="Review">
+            <i class="fas fa-star"></i>
+            <span>Review</span>
+        </a>
+        <a href="#contact" class="nav-link" aria-label="Kontak">
+            <i class="fas fa-envelope"></i>
+            <span>Kontak</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
